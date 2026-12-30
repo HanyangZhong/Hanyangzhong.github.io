@@ -103,10 +103,11 @@ layout: page
     <div class="publication-title"><span class="badge badge-new">New</span>DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation</div>
     <div>Liman Wang<sup>&dagger;</sup>, <strong>Hanyang Zhong</strong><sup>&dagger;</sup>, Zhaole Sun, Wenting Cao, Babar Jamil, Andy Tyrrell, Shan Luo, Jihong Zhu
       <span class="publication-meta">(<sup>&dagger;</sup>equal contribution)</span></div>
-    <div class="publication-meta"><em>IEEE Transactions on Robotics (T-RO), 2026, accepted</em></div>
+    <div class="publication-meta"><em>IEEE Transactions on Robotics (T-RO), 2026</em></div>
     <div class="publication-links">
       <a href="https://dexremo.github.io/">Project Page</a>
-      <a href="https://arxiv.org/abs/2611.15981">Paper</a>
+      <a href="https://ieeexplore.ieee.org/document/11821031/">Paper (IEEE)</a>
+      <a href="https://arxiv.org/abs/2611.15981">arXiv</a>
       <a href="https://youtu.be/4ot1Yy7es_o">Video</a>
     </div>
   </div>
@@ -165,7 +166,7 @@ layout: page
 <section>
   <h2>Highlights</h2>
   <ul class="highlights">
-    <li><strong>Co-first author of <a href="https://dexremo.github.io/">DexRemo</a>, accepted to IEEE T-RO (2026).</strong>
+    <li><strong>Co-first author of <a href="https://dexremo.github.io/">DexRemo</a>, published in IEEE T-RO (2026).</strong>
       Designed the hardware and fingertip force sensors for a low-cost, 12-DoF three-finger hand.
       Adding fingertip force raised imitation-learning success from <strong>24% to 83%</strong>,
       and the hand reached a <strong>62.5 N</strong> pull-out strength, the highest among the hands we compared.</li>
@@ -222,6 +223,7 @@ layout: page
 <section>
   <h2>News</h2>
   <ul class="news">
+    <li><span class="news-date">Dec 2026</span><a href="https://dexremo.github.io/">DexRemo</a> published in <strong>IEEE T-RO</strong> (<a href="https://ieeexplore.ieee.org/document/11821031/">IEEE Xplore</a>).</li>
     <li><span class="news-date">Nov 2026</span><a href="https://dexremo.github.io/">DexRemo</a> accepted to <strong>IEEE T-RO</strong>.</li>
     <li><span class="news-date">Nov 2026</span>Reviewer for <strong>ICRA 2027</strong> and <strong>RSS 2027</strong>.</li>
     <li><span class="news-date">Jun 2026</span>Presented MLLM-Fabric at <strong>ICRA 2026</strong>, Vienna.</li>
