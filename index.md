@@ -89,10 +89,12 @@ layout: page
 <div class="open-to">
   <strong>Seeking research internships</strong> (available from Dec 2026) in:
   <ul>
-    <li><strong>VLA / Robot Learning / Imitation Learning:</strong> training and fine-tuning ACT, Diffusion Policy, &pi;0 and SmolVLA;
-      contact-rich, vision&ndash;force fusion, bimanual and dexterous-hand imitation learning with real-robot closed-loop evaluation.</li>
-    <li><strong>Agentic Robots:</strong> LLM/MLLM agents for autonomous exploration, skill generation and task planning,
-      with tool calling, multi-agent feedback and Real2Sim2Real transfer.</li>
+    <li><strong>Robot-Use Agents (RUA):</strong> agent frameworks and harnesses that let LLMs/MLLMs operate real robots in closed loop,
+      through tool calling, code generation, and perception and force feedback.</li>
+    <li><strong>LLMs + Robotics:</strong> LLM/MLLM reasoning for task planning, skill generation and autonomous exploration
+      in contact-rich and dexterous manipulation.</li>
+    <li><strong>LLM fine-tuning and distillation:</strong> post-training large language and multimodal models,
+      and distilling them into smaller, faster models that can run on robots.</li>
   </ul>
 </div>
 
